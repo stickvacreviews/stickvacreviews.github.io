@@ -1,0 +1,247 @@
+[
+  {
+    "id": "dyson-v15-detect",
+    "rank": 1,
+    "featuredPick": true,
+    "award": "Best Overall",
+    "name": "Dyson V15 Detect",
+    "tagline": "Unmatched hardwood dust illumination, deep-carpet extraction, and sealed whole-machine HEPA filtration.",
+    "categories": ["flagship", "pet-hair", "hardwood"],
+    "weightLbs": "6.8 lbs",
+    "maxRuntimeMin": "Up to 60 min (Eco) / ~35 min (Auto)",
+    "binCapacityL": "0.77 L",
+    "filtration": "Whole-Machine Sealed HEPA (99.99% @ 0.3µm)",
+    "triggerStyle": "Hold-to-run trigger",
+    "swappableBattery": "Yes (click-in)",
+    "antiTangle": "Motorbar de-tangling vanes + Fluffy Optic",
+    "idealFloor": "Hardwood, tile, rugs & deep carpet",
+    "searchQuery": "Dyson V15 Detect Cordless Stick Vacuum",
+    "reviewParagraphs": [
+      "The Dyson V15 Detect remains the benchmark against which every other cordless stick vacuum is measured because it excels on both bare floors and thick rugs without asking you to compromise. On hardwood and tile, the included Fluffy Optic cleaner head casts a low-angle green beam across the floor that immediately exposes fine pet dander, flour, and sawdust that look invisible under ordinary room lighting. Switching to the Digital Motorbar head delivers strong carpet agitation while automatically throttling motor RPM via an acoustic piezo sensor whenever it encounters dense dust piles.",
+      "Where the V15 Detect separates itself over years of daily use is filtration hygiene and hair handling. Its fully sealed HEPA chamber traps fine allergens instead of puffing dusty exhaust back into the room, and the polycarbonate de-tangling comb inside the Motorbar strips long human and pet hair off the roller continuously. The main compromises are ergonomic: at nearly seven pounds with a continuous squeeze trigger (rather than a one-press power button), prolonged overhead dusting or whole-house sessions can tire sensitive wrists."
+    ],
+    "whoShouldBuy": "Households with mixed hardwood and plush carpet, allergy sufferers who need true whole-machine HEPA filtration, and buyers who want flagship suction that can replace a corded upright.",
+    "whoShouldSkip": "Shoppers with arthritis or trigger-finger discomfort who prefer a single-press power switch (see the Dyson V12 Detect Slim below), or buyers strictly shopping in the entry-level tier.",
+    "pros": [
+      "Fluffy Optic floor beam reveals microscopic dust on bare wood and tile",
+      "Strong deep-carpet extraction with automatic suction adjustment",
+      "Whole-machine sealed HEPA filtration and washable lifetime filter",
+      "Click-in removable battery makes long-term ownership practical"
+    ],
+    "cons": [
+      "Hold-to-run trigger fatigues hands during long sessions",
+      "Heavier in the hand than slim single-button stick vacuums",
+      "Wall-dock charging requires mounting or buying a freestanding floor stand"
+    ]
+  },
+  {
+    "id": "shark-stratos-iz862h",
+    "rank": 2,
+    "featuredPick": true,
+    "award": "Best for Pet Hair & Mixed Floors",
+    "name": "Shark Stratos Cordless (IZ862H)",
+    "tagline": "Dual brushrolls tackle pet hair on every surface without swapping heads, plus a folding wand that reaches under beds.",
+    "categories": ["flagship", "pet-hair", "hardwood"],
+    "weightLbs": "8.9 lbs",
+    "maxRuntimeMin": "Up to 60 min (Eco) / ~30 min (Clean Sense IQ)",
+    "binCapacityL": "0.70 L",
+    "filtration": "Anti-Allergen Complete Seal + HEPA",
+    "triggerStyle": "Power button (no constant hold)",
+    "swappableBattery": "Yes (removable pack)",
+    "antiTangle": "DuoClean PowerFins HairPro dual rollers",
+    "idealFloor": "Pet homes, low-to-medium carpet & hard floors",
+    "searchQuery": "Shark Stratos Cordless Vacuum IZ862H",
+    "reviewParagraphs": [
+      "If you hate stopping mid-clean to swap cleaner heads when moving from kitchen tile to living-room rugs, the Shark Stratos Cordless solves that friction cleanly. Its DuoClean PowerFins HairPro head pairs a soft front velvet roller (which polishes bare floors and pulls in large kibble without snowplowing) with a finned rear agitator built specifically to resist pet hair wrap. Clean Sense IQ infrared sensors continuously track incoming debris and ramp suction up automatically along baseboards and pet beds.",
+      "Two practical design choices make the Stratos unusually livable day to day: a standard thumb power switch that spares your index finger, and Shark's MultiFLEX hinged wand that bends 90 degrees so you can glide under sofas and low bed frames without kneeling. It also folds forward to stand upright on its own in a closet—no drilling holes into drywall for a wall dock. Its main drawback is weight: at nearly nine pounds overall, lifting the main body overhead for ceiling cobwebs feels noticeably heftier than a Dyson V12 or Levoit."
+    ],
+    "whoShouldBuy": "Multi-pet households with both bare floors and area rugs who want zero-swap cleaning, self-standing closet storage, and under-furniture reach without bending down.",
+    "whoShouldSkip": "Buyers who regularly carry their vacuum up and down multiple flights of stairs or prioritize an ultra-lightweight handheld wand.",
+    "pros": [
+      "DuoClean dual rollers handle hard floors and carpets without swapping heads",
+      "MultiFLEX hinged wand reaches deep under couches and stands upright folded",
+      "Thumb power switch eliminates trigger fatigue during whole-home cleaning",
+      "Odor Neutralizer cartridge helps keep pet-hair bin smells muted"
+    ],
+    "cons": [
+      "Noticeably heavier overall than Dyson and Levoit competitors",
+      "Dustbin capacity fills fairly fast in heavy-shedding multi-dog homes",
+      "Top-heavy balance when detached for overhead upholstery work"
+    ]
+  },
+  {
+    "id": "levoit-lvac-200",
+    "rank": 3,
+    "featuredPick": true,
+    "award": "Best Budget & Value Pick",
+    "name": "Levoit LVAC-200 Cordless Stick Vacuum",
+    "tagline": "Surprisingly refined daily pickup, whisper-calm acoustics, and tangle-resistant brushing at an approachable everyday tier.",
+    "categories": ["budget", "lightweight", "hardwood"],
+    "weightLbs": "6.2 lbs (3.2 lb handheld)",
+    "maxRuntimeMin": "Up to 50 min (Eco) / ~30 min (Med) / 12 min (Turbo)",
+    "binCapacityL": "0.75 L",
+    "filtration": "5-Stage Sealed Filtration",
+    "triggerStyle": "Power button (one-press toggle)",
+    "swappableBattery": "Yes (removable pack)",
+    "antiTangle": "Tangle-resistant comb & rubber strip roller",
+    "idealFloor": "Apartments, hardwood, laminate & low-pile rugs",
+    "searchQuery": "Levoit LVAC-200 Cordless Stick Vacuum",
+    "reviewParagraphs": [
+      "Most entry-tier cordless stick vacuums feel flimsy, rattle over hardwood seams, and clog after two weeks of human hair. The Levoit LVAC-200 breaks that pattern with genuinely thoughtful engineering: a comb-backed anti-tangle brushbar that handles medium-length hair smoothly, crisp LED headlights that catch crumbs under kitchen toe-kicks, and a balanced 6.2-pound frame that glides effortlessly with one hand. It even lies flat at 180 degrees to slip under dining chairs and console tables.",
+      "Because it uses a simple power button rather than a squeeze trigger and stays remarkably quiet on Eco and Medium speeds, the LVAC-200 is an easy daily reach for apartments, condos, and quick meal-prep sweeps. Be realistic about its limits, though: while bare-floor and low-pile rug pickup punches far above its class, deep high-pile carpet extraction and 12-minute Turbo battery stamina cannot match flagship Dyson or Shark motors."
+    ],
+    "whoShouldBuy": "Apartment dwellers, bare-floor homes, and value-minded shoppers who want a lightweight, quiet, easy-to-empty cordless stick without paying flagship premiums.",
+    "whoShouldSkip": "Large multi-story homes covered in thick wall-to-wall plush carpet where high-torque deep agitation is essential.",
+    "pros": [
+      "Lightweight 6.2 lb build with effortless 180-degree lay-flat steering",
+      "Simple one-press power button and noticeably quieter acoustics than rivals",
+      "Tangle-resistant roller handles daily hair far better than budget peers",
+      "Generous 0.75 L dustbin with one-click bottom release and removable battery"
+    ],
+    "cons": [
+      "Turbo mode drains the battery in roughly 12 minutes",
+      "Less deep-pile carpet agitation than Dyson V15 or Shark Stratos",
+      "No auto-suction dirt sensor; power modes are adjusted manually"
+    ]
+  },
+  {
+    "id": "dyson-v12-detect-slim",
+    "rank": 4,
+    "featuredPick": false,
+    "award": "Best Lightweight & Arthritis-Friendly",
+    "name": "Dyson V12 Detect Slim",
+    "tagline": "Dyson's laser dust-detect engineering packed into a 5.2-pound frame with a finger-saving single-press power button.",
+    "categories": ["flagship", "lightweight", "hardwood"],
+    "weightLbs": "5.2 lbs",
+    "maxRuntimeMin": "Up to 60 min (Eco) / ~30 min (Auto)",
+    "binCapacityL": "0.35 L",
+    "filtration": "Whole-Machine Sealed HEPA (99.99% @ 0.3µm)",
+    "triggerStyle": "Power button (one-press on/off)",
+    "swappableBattery": "Yes (click-in)",
+    "antiTangle": "Motorbar + Fluffy Optic laser head",
+    "idealFloor": "Hardwood, tile, stairs & light-to-medium rugs",
+    "searchQuery": "Dyson V12 Detect Slim Cordless Vacuum",
+    "reviewParagraphs": [
+      "The Dyson V12 Detect Slim fixes the two biggest complaints buyers have about full-size Dyson vacuums: wrist fatigue and holding down a trigger. Weighing just 5.2 pounds with a crisp red power button perched on top of the motor housing, you click once and steer smoothly around table legs, stairs, and curtains without gripping anything tightly. For older adults, buyers with hand arthritis, or anyone who cleans overhead vents and stair treads frequently, the ergonomic difference over the V15 Detect is immediately obvious.",
+      "Despite its slim silhouette, Dyson kept the good stuff: the signature Fluffy Optic green floor beam, acoustic dust-sensing Auto mode, whole-machine HEPA sealing, and the conical Hair Screw tool for sofas and pet cushions. The trade-off for that featherlight frame is a compact 0.35-liter dustbin. In a pet-heavy or multi-bedroom home, expect to empty the canister once or twice per full sweep—an easy point-and-shoot motion, though worth noting if you hate mid-session trips to the trash can."
+    ],
+    "whoShouldBuy": "Seniors, buyers with wrist or grip sensitivity, multi-story home owners carrying a vacuum up stairs, and predominantly hardwood homes wanting laser dust visibility.",
+    "whoShouldSkip": "Large homes with multiple heavy-shedding dogs where the compact 0.35 L bin will require frequent emptying.",
+    "pros": [
+      "Ultra-nimble 5.2 lb body is effortless on stairs and overhead reach",
+      "Single-press power button eliminates continuous trigger strain",
+      "Includes both Fluffy Optic laser hard-floor head and sealed HEPA filtration",
+      "Hair Screw motorized mini tool clears sofa pet hair cleanly"
+    ],
+    "cons": [
+      "Small 0.35 L dustbin fills quickly on large carpets or pet fur",
+      "Narrower cleaner head takes slightly more passes across wide rooms",
+      "Slightly lower peak suction than the heavier full-size V15 Detect"
+    ]
+  },
+  {
+    "id": "shark-powerdetect-clean-empty",
+    "rank": 5,
+    "featuredPick": false,
+    "award": "Best Self-Emptying Station",
+    "name": "Shark PowerDetect Clean & Empty (IP3251)",
+    "tagline": "Dock it after every pass and let the sealed auto-empty base evacuate dust and charge hands-free for up to a month.",
+    "categories": ["flagship", "pet-hair"],
+    "weightLbs": "8.4 lbs (stick)",
+    "maxRuntimeMin": "Up to 70 min (Eco) / ~35 min (Auto)",
+    "binCapacityL": "0.68 L stick + 2.0 L sealed dock",
+    "filtration": "HEPA Sealed Auto-Empty Dock + Stick Seal",
+    "triggerStyle": "Power button (no constant hold)",
+    "swappableBattery": "Yes (removable pack)",
+    "antiTangle": "DuoClean Detect dual-direction brushroll",
+    "idealFloor": "Allergy homes, mixed flooring & busy family rooms",
+    "searchQuery": "Shark PowerDetect Clean and Empty Cordless Vacuum",
+    "reviewParagraphs": [
+      "Emptying a bagless stick vacuum over a kitchen trash can is the messiest moment in allergy management—a single puff of fine dust undoes ten minutes of HEPA filtration. Shark's PowerDetect Clean & Empty solves that neatly: set the stick back onto its freestanding charging tower and the dock automatically sucks debris out of the handheld canister into a sealed 2-liter HEPA-filtered bin that holds weeks of household dust without needing disposable bags.",
+      "On the floor, Shark upgraded its dual-roller head with DirectionDetect engineering so backward strokes pull in cereal and litter almost as effectively as forward passes, alongside EdgeDetect suction boosting whenever the side sensor hugs a baseboard. The dock does require a dedicated square foot of wall outlet space and emits a brief 15-second jet-like roar during auto-evacuation (though a Quiet Mode button lets you disable emptying at night)."
+    ],
+    "whoShouldBuy": "Allergy sufferers who hate clouds of dust when emptying canisters, and busy families who want a dedicated freestanding dock that keeps the vacuum perpetually charged and empty.",
+    "whoShouldSkip": "Small studios lacking floor space for a freestanding tower dock, or buyers wanting a sub-6-pound featherweight stick.",
+    "pros": [
+      "Hands-free HEPA auto-empty dock eliminates dusty trash-can dumps",
+      "Strong forward AND reverse debris pickup thanks to DirectionDetect head",
+      "Freestanding charging tower requires zero drywall drilling",
+      "Quiet Mode lets you dock late at night without triggering evacuation noise"
+    ],
+    "cons": [
+      "Auto-empty dock takes permanent floor footprint near a wall outlet",
+      "Brief loud evacuation cycle when emptying the dustbin",
+      "Stick body feels bulkier than slimline Dyson or Levoit models"
+    ]
+  },
+  {
+    "id": "tineco-pure-one-s15-pet",
+    "rank": 6,
+    "featuredPick": false,
+    "award": "Best Smart Sensor & Easy-Empty",
+    "name": "Tineco Pure One S15 Pet",
+    "tagline": "Color-changing iLoop dirt ring, ZeroTangle brushbar, and a scraping trigger that wipes hair cleanly off the shroud.",
+    "categories": ["pet-hair", "hardwood"],
+    "weightLbs": "6.8 lbs",
+    "maxRuntimeMin": "Up to 40 min (Auto/Eco)",
+    "binCapacityL": "0.47 L",
+    "filtration": "5-Stage HEPA + PureCyclone Separation",
+    "triggerStyle": "Lockable trigger switch",
+    "swappableBattery": "Yes (removable pack)",
+    "antiTangle": "ZeroTangle V-shaped bristle + dual comb",
+    "idealFloor": "Hardwood, tile, pet hair & medium-pile rugs",
+    "searchQuery": "Tineco Pure One S15 Pet Cordless Vacuum",
+    "reviewParagraphs": [
+      "Tineco's Pure One S15 Pet focuses heavily on tactile polish and maintenance convenience. Its signature iLoop LED ring glows red when sensors detect hidden dust or pet dander and transitions smoothly to blue once a pass is genuinely clean, taking the guesswork out of invisible fine dirt on rugs. Equally clever is the one-touch emptying trigger: pressing the lever pushes an internal ring downward along the metal mesh shroud, scraping tangled fur and lint straight into the trash so you never have to reach inside with your fingers.",
+      "The S15 Pet also ships with a freestanding storage base (no wall screws needed) and a lockable trigger switch. Its real-world limitation is battery endurance: at up to 40 minutes in light Auto use—and far shorter in Max—it is tailored for small-to-medium single-level homes rather than sprawling 3,000-square-foot floor plans unless you keep a spare battery pack handy."
+    ],
+    "whoShouldBuy": "Pet owners who appreciate instant visual clean-floor feedback, finger-free bin scraping, and a freestanding charging dock straight out of the box.",
+    "whoShouldSkip": "Owners of large multi-story homes who need 55–60 minutes of uninterrupted runtime on a single charge.",
+    "pros": [
+      "iLoop red-to-blue dust ring gives instant visual proof when floors are clean",
+      "Built-in bin scraper wipes hair off the cyclone shroud without hand contact",
+      "ZeroTangle V-bristle brushbar resists pet hair wrap reliably",
+      "Includes freestanding charging stand—no wall mounting required"
+    ],
+    "cons": [
+      "Shorter 40-minute maximum runtime than Dyson V15 or Shark PowerDetect",
+      "Compact 0.47 L bin needs regular emptying during heavy shedding seasons",
+      "Deep high-pile carpet agitation trails flagship Dyson Motorbar heads"
+    ]
+  },
+  {
+    "id": "dyson-v8-plus",
+    "rank": 7,
+    "featuredPick": false,
+    "award": "Best Entry-Level Dyson",
+    "name": "Dyson V8 Plus",
+    "tagline": "A proven lightweight classic with updated de-tangling Motorbar vanes for apartments and quick daily touch-ups.",
+    "categories": ["budget", "lightweight"],
+    "weightLbs": "5.6 lbs",
+    "maxRuntimeMin": "Up to 40 min (Normal) / 7 min (Max)",
+    "binCapacityL": "0.54 L",
+    "filtration": "Whole-Machine Advanced Filtration",
+    "triggerStyle": "Hold-to-run trigger",
+    "swappableBattery": "Fixed (screw-in replacement)",
+    "antiTangle": "Updated Motorbar de-tangling vanes",
+    "idealFloor": "Small apartments, stairs, cars & low-pile rugs",
+    "searchQuery": "Dyson V8 Plus Cordless Stick Vacuum",
+    "reviewParagraphs": [
+      "Years after its original debut, the refreshed Dyson V8 Plus—now equipped with Dyson's polycarbonate de-tangling Motorbar cleaner head—remains a dependable entry point into the Dyson ecosystem. At 5.6 pounds with balanced weight distribution, it converts quickly into a nimble handheld for stairs, sofa cushions, and car interiors, and its hygiene-eject bin slides debris downward in one pull.",
+      "Shoppers should understand where the V8 Plus shows its age compared to newer siblings: there is no LCD runtime readout, no optical dust beam, no auto-suction sensor, and Max mode lasts roughly seven minutes before thermal cutoff. Still, on standard power across bare floors and low-pile apartment rugs, it delivers crisp, consistent suction and huge third-party replacement part availability."
+    ],
+    "whoShouldBuy": "Apartment renters, dorms, or secondary-floor buyers wanting proven Dyson build quality and easy part availability at an entry-level tier.",
+    "whoShouldSkip": "Large-home buyers needing long Max-mode stamina, click-in hot-swap batteries, or a single-press non-trigger power switch.",
+    "pros": [
+      "Lightweight 5.6 lb chassis converts effortlessly for stairs and car detailing",
+      "Updated Motorbar head prevents long hair from binding around the roller",
+      "Widely available replacement batteries, filters, and attachments",
+      "Smooth maneuverability around tight apartment furniture legs"
+    ],
+    "cons": [
+      "Max suction drains the battery in roughly 7 minutes",
+      "Requires holding the trigger continuously while vacuuming",
+      "Battery pack is screwed in rather than quick click-in swappable"
+    ]
+  }
+]
